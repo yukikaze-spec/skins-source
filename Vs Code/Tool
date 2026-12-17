@@ -19,6 +19,13 @@ Script Execution
 - Required packages will also be installed during execution.
 - zstd: You must find and install this package manually.
 
+File Extraction and Compression
+
+- File extraction and compression will use "BytesIO" for in-memory processing.
+- Files will not be written to the disk during the extraction and compression process.
+- Instead, all operations will be performed directly in memory (RAM).
+- This approach avoids unnecessary disk I/O and reduces processing time, making the workflow more efficient.
+
 Modification Order
 
 The files must be modified in the following order:
