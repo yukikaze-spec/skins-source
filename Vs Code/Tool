@@ -1,0 +1,32 @@
+File Modules – Modification Order
+
+Required Components
+
+1. Resources
+
+- Contains the game's resource files.
+
+2. Tasks
+
+- Contains the skin files to be processed.
+- Example: "54402"
+  - "544" = Hero Yan
+  - "02" = Skin Kamado Tanjirou
+
+Script Execution
+
+- Run the script to begin the modification process.
+- Required packages will also be installed during execution.
+- zstd: You must find and install this package manually.
+
+Modification Order
+
+The files must be modified in the following order:
+
+1. Ages
+2. AssetRefs
+3. Databin
+4. Model
+5. Thanos
+
+Important: Follow the modification order exactly to ensure all modules are processed correctly.
